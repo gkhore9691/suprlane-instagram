@@ -1,0 +1,43 @@
+[
+  {
+    "id": "post-1",
+    "images": [
+      "post-1.jpg"
+    ],
+    "caption": "Meet SuprLane. We get AI-built apps ready for paying customers.\nBuilt something with AI? Send us a DM and tell us about it.\n#buildinpublic #startupindia #vibecoding"
+  },
+  {
+    "id": "post-2",
+    "images": [
+      "post-2.jpg"
+    ],
+    "caption": "A demo has one user who knows where to click. Customers don’t.\nWhat broke first when real people used your app? Tell us below.\n#founders #vibecoding #appdevelopment"
+  },
+  {
+    "id": "post-3",
+    "images": [
+      "post-3-1.jpg",
+      "post-3-2.jpg",
+      "post-3-3.jpg",
+      "post-3-4.jpg",
+      "post-3-5.jpg",
+      "post-3-6.jpg",
+      "post-3-7.jpg"
+    ],
+    "caption": "Five checks before your first paying customer. Save this for launch week.\nWhich one are you least sure about?\n#startuptips #vibecoding #founders"
+  },
+  {
+    "id": "post-4",
+    "images": [
+      "post-4.jpg"
+    ],
+    "caption": "Review, fix, launch. That is how we get AI-built apps ready for customers.\nIs yours nearly there? Send us a DM.\n#appdevelopment #uxdesign #startupindia"
+  },
+  {
+    "id": "post-5",
+    "images": [
+      "post-5.jpg"
+    ],
+    "caption": "Two engineers, one designer. The people you talk to do the work.\nSay hello and tell us what you’re building.\n#meettheteam #buildinpublic #uxdesign"
+  }
+]
